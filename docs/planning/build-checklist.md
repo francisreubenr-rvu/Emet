@@ -1,6 +1,6 @@
 # EMET Master Implementation Checklist
 
-This checklist is derived directly from `EMET_Build_Prompt.md` and is the source-of-truth build tracker.
+This checklist is derived directly from `build-prompt.md` and is the source-of-truth build tracker.
 
 ## Phase 0 - Foundation Reset
 
