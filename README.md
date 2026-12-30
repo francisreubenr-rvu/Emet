@@ -6,6 +6,10 @@ EMET runs several security scanners, puts their results in one list, and works o
 
 > **Winner, CyberShield 2026.** Built by Francis Reuben R, Aryan Dubey, Gopreet Shaharsh and Niharika KP.
 
+<p align="center">
+  <img src="docs/images/scan-console.webp" alt="The scan console: a target box, the list of scanners to run, and a live progress panel." width="100%">
+</p>
+
 ## How it works
 
 ```mermaid
@@ -93,7 +97,7 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-There are 76 tests. The ones for threat data use the live EPSS and CISA feeds, and cope when you're offline.
+There are 76 tests. Start Redis first, and stay online: some tests look up a public address, and the threat data ones read the live EPSS and CISA feeds.
 
 </details>
 
